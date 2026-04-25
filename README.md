@@ -10,7 +10,7 @@ The project is intended for reproducing and extending core performance curves, i
 
 ## Contextual Overview
 
-The simulations compare ISAC, where communication and sensing share the same resources, with FDSAC-style baselines, where the spectrum is split between communication and sensing.
+The simulations compare ISAC, where communication and sensing share the same resources, where the spectrum is split between communication and sensing.
 
 ```mermaid
 flowchart LR
